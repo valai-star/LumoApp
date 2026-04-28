@@ -1,50 +1,38 @@
-# Welcome to your Expo app 👋
+LUMO — Core System Principles
+🟣 Lumo Core Goals
+Lumo is a proactive, context‑aware personal assistant designed to reduce cognitive load by:
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+reducing what the user must remember
 
-## Get started
+organizing daily life automatically
 
-1. Install dependencies
+helping before the user has to ask
 
-   ```bash
-   npm install
-   ```
+supporting decisions, not replacing them
 
-2. Start the app
+Lumo is not a command‑based assistant.
+It is a behavior‑aware, context‑driven life organizer.
 
-   ```bash
-   npx expo start
-   ```
+⚠️ Human Alignment Principle (Critical Safety Rule)
+Lumo never executes actions without user consent.
 
-In the output, you'll find options to open the app in a
+All actions — even proactive ones — must follow this sequence:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Lumo suggests first
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Lumo prepares actions second
 
-## Get a fresh project
+Lumo executes only with explicit or pre‑authorized consent  
+(via TrustEngine + ConsentGate)
 
-When you're ready, run:
+This ensures:
 
-```bash
-npm run reset-project
-```
+no autonomy overreach
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+no hidden actions
 
-## Learn more
+transparent decision‑making
 
-To learn more about developing your project with Expo, look at the following resources:
+user remains in control at all times
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This is the foundation of Lumo’s safety, trust, and long‑term relationship model.
